@@ -6,3 +6,7 @@ if __name__ == "__main__":
 
 def farewell(name):
     return f"Goodbye, {name}!"
+
+
+def say_goodbye(name):
+	return f"Goodbye, {name}!"
