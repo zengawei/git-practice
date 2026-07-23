@@ -9,3 +9,6 @@ def to_lower(text):
 
 def capitalize(text):
     return text.capitalize()
+
+def is_palindrome(text): 
+	return text == text[::-1]
